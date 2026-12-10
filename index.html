@@ -4,11 +4,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>𝖃𝟕 - 𝐂 𝐑 𝐄 𝐖 🩸</title>
 
-  <img src="./Squad%20jpg.jpg" alt="Squad Logo">
-
-  <style>
+<style>
 * {
   margin: 0;
   padding: 0;
@@ -16,25 +15,32 @@
   scroll-behavior: smooth;
 }
 
-    <img src="./Owner%20jpg.jpg" alt="Owner Photo">
+:root {
+  --black: #050505;
+  --dark: #101010;
+  --red: #e00025;
+  --light-red: #ff263f;
+  --white: #ffffff;
+  --gray: #aaaaaa;
+}
+
 body {
-  
-  background: #050505;
-  color: white;
+  background: var(--black);
+  color: var(--white);
   font-family: Arial, sans-serif;
 }
 
 header {
   background: #080808;
-  border-bottom: 2px solid #c90020;
-  padding: 18px;
+  border-bottom: 2px solid var(--red);
+  padding: 17px;
   position: sticky;
   top: 0;
   z-index: 100;
 }
 
 nav {
-  max-width: 1100px;
+  max-width: 1150px;
   margin: auto;
   display: flex;
   justify-content: space-between;
@@ -44,51 +50,57 @@ nav {
 }
 
 .brand {
-  font-size: 23px;
-  font-weight: bold;
+  font-size: 22px;
+  font-weight: 900;
 }
 
 .brand span {
-  color: red;
+  color: var(--red);
 }
 
 nav a {
-  color: white;
   text-decoration: none;
+  color: white;
   margin: 5px;
   font-size: 13px;
+  font-weight: bold;
 }
 
 nav a:hover {
-  color: red;
+  color: var(--red);
 }
 
 .hero {
   min-height: 90vh;
-  padding: 50px 15px;
+  padding: 45px 15px;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   text-align: center;
-  background: radial-gradient(circle, #50000c, #050505 75%);
+
+  background:
+    radial-gradient(ellipse at center,
+    #42000c 0%,
+    #170006 40%,
+    #050505 80%);
 }
 
 .logo {
-  width: 250px;
-  height: 250px;
+  width: 260px;
+  height: 260px;
   object-fit: cover;
   border-radius: 50%;
-  border: 4px solid white;
-  box-shadow: 0 0 25px red;
+  border: 4px solid var(--red);
+  box-shadow: 0 0 35px #e0002580;
 }
 
 .hero h1 {
   font-size: clamp(32px, 7vw, 65px);
-  margin: 25px 0 10px;
+  margin: 25px 0 12px;
 }
 
 .red {
-  color: #ed001e;
+  color: var(--red);
 }
 
 .hero p {
@@ -98,52 +110,57 @@ nav a:hover {
 
 .btn {
   display: inline-block;
-  background: #d00020;
+  background: var(--red);
   color: white;
-  padding: 13px 25px;
+  padding: 14px 25px;
   margin: 20px 5px;
   border-radius: 5px;
   text-decoration: none;
   font-weight: bold;
+  transition: .3s;
 }
 
 .btn:hover {
-  background: #850014;
+  background: #850015;
+  transform: translateY(-3px);
 }
 
 section {
-  max-width: 1050px;
+  max-width: 1100px;
   margin: auto;
-  padding: 65px 20px;
+  padding: 70px 20px;
 }
 
 .heading {
   text-align: center;
-  font-size: 34px;
+  font-size: 35px;
   margin-bottom: 12px;
 }
 
 .description {
   text-align: center;
-  color: #aaa;
+  color: var(--gray);
   margin-bottom: 35px;
 }
 
+/* OWNER */
+
 .owner-card {
-  max-width: 750px;
+  max-width: 780px;
   margin: auto;
-  background: #111;
-  border: 1px solid #444;
-  border-radius: 12px;
-  overflow: hidden;
   display: grid;
   grid-template-columns: 1fr 1fr;
+  background: var(--dark);
+  border: 1px solid #4b111b;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 20px #e0002515;
 }
 
 .owner-photo {
   width: 100%;
   height: 100%;
-  min-height: 300px;
+  min-height: 320px;
   object-fit: cover;
 }
 
@@ -155,9 +172,9 @@ section {
 }
 
 .owner-info h2 {
-  color: red;
+  color: var(--light-red);
+  font-size: 26px;
   margin: 15px 0;
-  font-size: 25px;
 }
 
 .owner-info p {
@@ -165,79 +182,93 @@ section {
   margin: 5px 0;
 }
 
+/* RULES */
+
 .rules-box {
-  max-width: 800px;
+  max-width: 850px;
   margin: auto;
+  padding: 28px;
   background: #101010;
-  border: 1px solid #444;
-  border-top: 4px solid red;
+  border: 1px solid #50101a;
+  border-top: 4px solid var(--red);
   border-radius: 10px;
-  padding: 25px;
+  box-shadow: 0 0 25px #e0002515;
 }
 
 .rules-box h3 {
   text-align: center;
+  font-size: 23px;
   margin-bottom: 20px;
+  color: var(--light-red);
 }
 
 .rule {
-  padding: 17px 5px;
+  padding: 18px 5px;
   border-bottom: 1px solid #333;
-  line-height: 1.8;
+  line-height: 1.9;
 }
 
 .welcome {
-  background: #200006;
-  text-align: center;
-  padding: 25px 10px;
   margin-top: 25px;
+  padding: 25px 10px;
+  background: #260008;
+  border: 1px solid #6b0015;
   border-radius: 8px;
+  text-align: center;
 }
 
 .welcome strong {
   display: block;
-  color: red;
-  font-size: 26px;
+  color: var(--light-red);
+  font-size: 28px;
   margin: 12px 0;
 }
 
+/* APPLICATION */
+
 .form-box {
-  max-width: 700px;
+  max-width: 720px;
   margin: auto;
-  padding: 25px;
-  background: #101010;
-  border: 1px solid #444;
-  border-top: 4px solid red;
+  padding: 30px;
+  background: var(--dark);
+  border: 1px solid #50101a;
+  border-top: 4px solid var(--red);
   border-radius: 10px;
 }
 
 label {
   display: block;
-  margin: 17px 0 8px;
+  margin: 18px 0 8px;
   font-weight: bold;
 }
 
 input, select {
   width: 100%;
-  padding: 14px;
-  background: #080808;
-  border: 1px solid #555;
+  padding: 15px;
+  background: #050505;
+  border: 1px solid #444;
   color: white;
   border-radius: 5px;
   outline: none;
+  font-size: 15px;
 }
 
 input:focus, select:focus {
-  border-color: red;
+  border-color: var(--red);
+  box-shadow: 0 0 8px #e0002540;
+}
+
+input::placeholder {
+  color: #777;
 }
 
 .notice {
-  margin: 22px 0;
-  padding: 15px;
-  background: #260006;
-  border-left: 4px solid red;
+  margin: 23px 0;
+  padding: 17px;
+  background: #270007;
+  border-left: 4px solid var(--red);
   color: #eee;
-  line-height: 1.7;
+  line-height: 1.8;
 }
 
 .submit-btn {
@@ -245,7 +276,7 @@ input:focus, select:focus {
   padding: 16px;
   border: none;
   border-radius: 5px;
-  background: #d00020;
+  background: var(--red);
   color: white;
   font-weight: bold;
   font-size: 16px;
@@ -253,7 +284,7 @@ input:focus, select:focus {
 }
 
 .submit-btn:hover {
-  background: #850014;
+  background: #850015;
 }
 
 .hidden {
@@ -263,18 +294,26 @@ input:focus, select:focus {
 #message {
   text-align: center;
   margin-top: 15px;
-  line-height: 1.6;
+  line-height: 1.7;
 }
+
+/* FOOTER */
 
 footer {
   text-align: center;
-  background: #090909;
-  border-top: 1px solid #444;
-  padding: 30px 15px;
+  background: #080808;
+  border-top: 2px solid var(--red);
+  padding: 35px 15px;
   color: #aaa;
 }
 
+footer h3 {
+  color: var(--red);
+  margin-bottom: 10px;
+}
+
 @media(max-width:650px) {
+
   nav {
     justify-content: center;
   }
@@ -290,6 +329,15 @@ footer {
   .owner-info {
     text-align: center;
   }
+
+  .logo {
+    width: 210px;
+    height: 210px;
+  }
+
+  .form-box {
+    padding: 20px;
+  }
 }
 </style>
 </head>
@@ -298,27 +346,30 @@ footer {
 
 <header>
 <nav>
-  <div class="brand">
-    𝖃𝟕 - <span>𝐂 𝐑 𝐄 𝐖 🩸</span>
-  </div>
 
-  <div>
-    <a href="#home">HOME</a>
-    <a href="#owner">OWNER</a>
-    <a href="#rules">RULES</a>
-    <a href="#apply">APPLY</a>
-  </div>
+<div class="brand">
+𝖃𝟕 - <span>𝐂 𝐑 𝐄 𝐖 🩸</span>
+</div>
+
+<div>
+<a href="#home">HOME</a>
+<a href="#owner">OWNER</a>
+<a href="#rules">RULES</a>
+<a href="#apply">APPLY</a>
+</div>
+
 </nav>
 </header>
 
-<!-- HOME PAGE -->
+<!-- HOME -->
 
 <div class="hero" id="home">
 
 <div>
 
-<img class="logo"
-src="Squad%20jpg.jpg"
+<img
+class="logo"
+src="./Squadjpg.jpg"
 alt="X7 CREW Squad Logo">
 
 <p class="red">OFFICIAL SQUAD WEBSITE</p>
@@ -336,7 +387,7 @@ alt="X7 CREW Squad Logo">
 </div>
 </div>
 
-<!-- OWNER SECTION -->
+<!-- OWNER -->
 
 <section id="owner">
 
@@ -350,8 +401,9 @@ X7 CREW OFFICIAL ADMINISTRATION
 
 <div class="owner-card">
 
-<img class="owner-photo"
-src="Owner%20jpg.jpg"
+<img
+class="owner-photo"
+src="./Ownerjpg.jpg"
 alt="X7 Alpha Owner">
 
 <div class="owner-info">
@@ -365,10 +417,11 @@ alt="X7 Alpha Owner">
 <p>𝖃𝟕 - 𝐂 𝐑 𝐄 𝐖 🩸</p>
 
 </div>
+
 </div>
 </section>
 
-<!-- RULES SECTION -->
+<!-- RULES -->
 
 <section id="rules">
 
@@ -377,7 +430,7 @@ OFFICIAL <span class="red">RULES</span>
 </h2>
 
 <p class="description">
-ʀᴜʟᴇꜱ ꜰᴏʀ ᴍᴇᴍʙᴇʀꜱ❕
+RULES FOR MEMBERS ❗
 </p>
 
 <div class="rules-box">
@@ -517,8 +570,6 @@ SUBMIT APPLICATION VIA WHATSAPP 🩸
 
 </footer>
 
-<!-- JAVASCRIPT -->
-
 <script>
 
 const form =
@@ -552,21 +603,18 @@ form.addEventListener("submit", function(e) {
 
   if (select.value === "ඔව්") {
 
-    message.style.color = "red";
+    message.style.color = "#ff263f";
 
     message.textContent =
     "ඔබ දැනට වෙනත් Squad එකක සිටින නිසා Application එක භාරගත නොහැක.";
 
     return;
-
   }
 
   const data = new FormData(form);
 
   const name = data.get("name");
-
   const username = data.get("username");
-
   const age = data.get("age");
 
   const previous =
