@@ -4,271 +4,605 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>X7 CREW 🩸</title>
+<title>𝖃𝟕 - 𝐂 𝐑 𝐄 𝐖 🩸</title>
+
 <style>
-:root {
-  --red:#e50920;
-  --bg:#070707;
-  --white:#f5f5f5;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
-* {box-sizing:border-box}
-html {scroll-behavior:smooth}
+
 body {
-  margin:0;
-  background:var(--bg);
-  color:var(--white);
-  font-family:Arial,sans-serif;
-  line-height:1.6;
+  background: #050505;
+  color: white;
+  font-family: Arial, sans-serif;
 }
-a {color:inherit;text-decoration:none}
+
 header {
-  position:sticky;top:0;z-index:10;
-  background:#080808;
-  border-bottom:1px solid #333;
+  background: #080808;
+  border-bottom: 2px solid #c90020;
+  padding: 18px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
+
 nav {
-  max-width:1100px;margin:auto;padding:15px;
-  display:flex;justify-content:space-between;
-  flex-wrap:wrap;gap:15px;
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
 }
-.brand {font-weight:900;letter-spacing:2px}
-.brand span {color:var(--red)}
-.navlinks {display:flex;gap:15px;font-size:13px}
-.navlinks a:hover {color:var(--red)}
+
+.brand {
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.brand span {
+  color: red;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 5px;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: red;
+}
+
 .hero {
-  min-height:85vh;display:grid;place-items:center;
-  text-align:center;padding:50px 15px;
-  background:radial-gradient(ellipse,#310009,#070707 75%);
+  min-height: 90vh;
+  padding: 50px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(circle, #50000c, #050505 75%);
 }
-.hero-logo {
-  width:min(270px,70vw);aspect-ratio:1;
-  object-fit:cover;border-radius:50%;
-  border:3px solid white;
+
+.logo {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 0 25px red;
 }
-h1 {font-size:clamp(35px,8vw,70px)}
-h1 span,.red {color:var(--red)}
-.tagline {letter-spacing:3px}
+
+.hero h1 {
+  font-size: clamp(32px, 7vw, 65px);
+  margin: 25px 0 10px;
+}
+
+.red {
+  color: #ed001e;
+}
+
+.hero p {
+  letter-spacing: 3px;
+  color: #ddd;
+}
+
 .btn {
-  display:inline-block;padding:12px 22px;
-  background:var(--red);margin:10px;
-  font-weight:bold;border-radius:5px;
+  display: inline-block;
+  background: #d00020;
+  color: white;
+  padding: 13px 25px;
+  margin: 20px 5px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
 }
+
+.btn:hover {
+  background: #850014;
+}
+
 section {
-  max-width:1050px;margin:auto;padding:60px 20px;
+  max-width: 1050px;
+  margin: auto;
+  padding: 65px 20px;
 }
-.section-title {text-align:center;font-size:32px}
-.sub {text-align:center;color:#aaa;margin-bottom:30px}
+
+.heading {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.description {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 35px;
+}
+
 .owner-card {
-  max-width:760px;margin:auto;
-  display:grid;grid-template-columns:300px 1fr;
-  background:#111;border:1px solid #333;
-  border-radius:12px;overflow:hidden;
+  max-width: 750px;
+  margin: auto;
+  background: #111;
+  border: 1px solid #444;
+  border-radius: 12px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 }
-.owner-card img {
-  width:100%;height:100%;min-height:260px;
-  object-fit:cover;
+
+.owner-photo {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  object-fit: cover;
 }
-.owner-info {padding:25px;align-self:center}
-.owner-info h3 {font-size:25px}
-.role {color:#ff5364;font-weight:bold}
-.rules,.form-wrap {
-  max-width:780px;margin:auto;
-  background:#101010;border:1px solid #333;
-  border-top:3px solid var(--red);
-  border-radius:10px;padding:25px;
+
+.owner-info {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
-.rules h3 {text-align:center}
-.rule {padding:15px 4px;border-bottom:1px solid #333}
+
+.owner-info h2 {
+  color: red;
+  margin: 15px 0;
+  font-size: 25px;
+}
+
+.owner-info p {
+  color: #ccc;
+  margin: 5px 0;
+}
+
+.rules-box {
+  max-width: 800px;
+  margin: auto;
+  background: #101010;
+  border: 1px solid #444;
+  border-top: 4px solid red;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.rules-box h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.rule {
+  padding: 17px 5px;
+  border-bottom: 1px solid #333;
+  line-height: 1.8;
+}
+
 .welcome {
-  text-align:center;margin-top:25px;
-  padding:22px;background:#190307;
+  background: #200006;
+  text-align: center;
+  padding: 25px 10px;
+  margin-top: 25px;
+  border-radius: 8px;
 }
-.welcome strong {font-size:30px;display:block}
-label {display:block;font-weight:bold;margin:15px 0 6px}
-input,select {
-  width:100%;padding:13px;
-  background:#080808;color:white;
-  border:1px solid #444;border-radius:5px;
+
+.welcome strong {
+  display: block;
+  color: red;
+  font-size: 26px;
+  margin: 12px 0;
 }
+
+.form-box {
+  max-width: 700px;
+  margin: auto;
+  padding: 25px;
+  background: #101010;
+  border: 1px solid #444;
+  border-top: 4px solid red;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin: 17px 0 8px;
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  padding: 14px;
+  background: #080808;
+  border: 1px solid #555;
+  color: white;
+  border-radius: 5px;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: red;
+}
+
 .notice {
-  padding:12px;background:#1b080b;
-  border-left:3px solid var(--red);
-  margin:18px 0;font-size:13px;
+  margin: 22px 0;
+  padding: 15px;
+  background: #260006;
+  border-left: 4px solid red;
+  color: #eee;
+  line-height: 1.7;
 }
-.submit {
-  width:100%;padding:15px;
-  background:var(--red);color:white;
-  border:0;font-size:16px;font-weight:bold;
-  cursor:pointer;border-radius:5px;
+
+.submit-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 5px;
+  background: #d00020;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
 }
-.hidden {display:none}
+
+.submit-btn:hover {
+  background: #850014;
+}
+
+.hidden {
+  display: none;
+}
+
+#message {
+  text-align: center;
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
 footer {
-  text-align:center;padding:25px;
-  border-top:1px solid #333;color:#aaa;
+  text-align: center;
+  background: #090909;
+  border-top: 1px solid #444;
+  padding: 30px 15px;
+  color: #aaa;
 }
+
 @media(max-width:650px) {
-  .owner-card {grid-template-columns:1fr}
-  .owner-card img {height:320px}
-  .nav {flex-direction:column}
+  nav {
+    justify-content: center;
+  }
+
+  .owner-card {
+    grid-template-columns: 1fr;
+  }
+
+  .owner-photo {
+    height: 330px;
+  }
+
+  .owner-info {
+    text-align: center;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
 <nav>
-<a class="brand" href="#home">𝖃𝟕 <span>CREW 🩸</span></a>
-<div class="navlinks">
-<a href="#home">HOME</a>
-<a href="#owner">OWNER</a>
-<a href="#rules">RULES</a>
-<a href="#apply">APPLY</a>
-</div>
+  <div class="brand">
+    𝖃𝟕 - <span>𝐂 𝐑 𝐄 𝐖 🩸</span>
+  </div>
+
+  <div>
+    <a href="#home">HOME</a>
+    <a href="#owner">OWNER</a>
+    <a href="#rules">RULES</a>
+    <a href="#apply">APPLY</a>
+  </div>
 </nav>
 </header>
 
-<main>
+<!-- HOME PAGE -->
+
 <div class="hero" id="home">
+
 <div>
-<img class="hero-logo" src="assets/x7-crew-logo.jpg" alt="X7 Logo">
+
+<img class="logo"
+src="Squad%20jpg.jpg"
+alt="X7 CREW Squad Logo">
+
 <p class="red">OFFICIAL SQUAD WEBSITE</p>
-<h1>𝖃𝟕 - <span>𝐂 𝐑 𝐄 𝐖</span> 🩸</h1>
-<p class="tagline">THE GAME OF ALPHA</p>
-<a class="btn" href="#apply">JOIN X7 CREW</a>
-<a class="btn" href="#rules">VIEW RULES</a>
+
+<h1>
+𝖃𝟕 - <span class="red">𝐂 𝐑 𝐄 𝐖</span> 🩸
+</h1>
+
+<p>THE GAME OF ALPHA</p>
+
+<a href="#apply" class="btn">JOIN X7 CREW</a>
+
+<a href="#rules" class="btn">VIEW RULES</a>
+
 </div>
 </div>
 
+<!-- OWNER SECTION -->
+
 <section id="owner">
-<h2 class="section-title">SQUAD <span class="red">OWNER</span></h2>
-<p class="sub">X7 CREW Official Administration</p>
+
+<h2 class="heading">
+SQUAD <span class="red">OWNER</span>
+</h2>
+
+<p class="description">
+X7 CREW OFFICIAL ADMINISTRATION
+</p>
+
 <div class="owner-card">
-<img src="assets/x7-alpha-owner.jpg" alt="X7 Alpha">
+
+<img class="owner-photo"
+src="Owner%20jpg.jpg"
+alt="X7 Alpha Owner">
+
 <div class="owner-info">
-<span class="role">OWNER & CREW LEADER</span>
-<h3>𝐗𝟕 - 𝐀𝐋𝐏𝐇𝐀 ॐ !¡ 🩸</h3>
+
+<p class="red">OWNER & CREW LEADER</p>
+
+<h2>𝐗𝟕 - 𝐀𝐋𝐏𝐇𝐀 ॐ !¡</h2>
+
 <p>ONE AND ONLY ALPHA</p>
+
 <p>𝖃𝟕 - 𝐂 𝐑 𝐄 𝐖 🩸</p>
+
 </div>
 </div>
 </section>
 
+<!-- RULES SECTION -->
+
 <section id="rules">
-<h2 class="section-title">OFFICIAL <span class="red">CREW RULES</span></h2>
-<div class="rules">
+
+<h2 class="heading">
+OFFICIAL <span class="red">RULES</span>
+</h2>
+
+<p class="description">
+ʀᴜʟᴇꜱ ꜰᴏʀ ᴍᴇᴍʙᴇʀꜱ❕
+</p>
+
+<div class="rules-box">
+
 <h3>ʀᴜʟᴇꜱ ꜰᴏʀ ᴍᴇᴍʙᴇʀꜱ❕</h3>
+
 <div class="rule">
 👄 අපි දෙන ලෝගෝ එක අනිවාර්යයෙන්ම TikTok Page එකේ දාගන්න ඕනේ...❗
 </div>
+
 <div class="rule">
 👄 අපේ Bio එක "𝖃𝟕 - 𝐂 𝐑 𝐄 𝐖 🩸" අනිවාර්යයෙන්ම TikTok Bio එකේ තියෙන්න ඕන...❗
 </div>
+
 <div class="rule">
 👄 වලි දාගන්න බෑ. ඔක්කොම උදව් කරගෙන සහෝදරයෝ වගේ ඉන්න ඕන 🫂🫀...❗
 </div>
+
 <div class="rule">
 👄 අපේ Name Style එක දාලා තියෙන්න ඕන (𝐗𝟕 - 𝐀𝐋𝐅𝐇𝐀 ॐ !¡)
 </div>
+
 <div class="welcome">
+
 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 𝐓𝐎 🫵👇
+
 <strong>𝖃𝟕 - 𝐂 𝐑 𝐄 𝐖 🩸</strong>
+
 හැප්පුනොත් හැප්පෙනවා වෙනකම්ම යට 🧘‍♂️🍃!
+
 </div>
+
 </div>
 </section>
 
-<section id="apply">
-<h2 class="section-title">MEMBER <span class="red">APPLICATION</span></h2>
-<p class="sub">OFFICIAL X7 CREW JOIN FORM 🩸</p>
+<!-- APPLICATION FORM -->
 
-<div class="form-wrap">
+<section id="apply">
+
+<h2 class="heading">
+MEMBER <span class="red">APPLICATION</span>
+</h2>
+
+<p class="description">
+OFFICIAL X7 CREW JOIN FORM 🩸
+</p>
+
+<div class="form-box">
+
 <form id="applicationForm">
 
 <label>සම්පූර්ණ නම (Name) *</label>
-<input name="name" required maxlength="80" placeholder="ඔයාගේ නම">
+
+<input
+type="text"
+name="name"
+placeholder="ඔයාගේ නම"
+required
+maxlength="80">
 
 <label>TikTok Username *</label>
-<input name="username" required maxlength="50" placeholder="@username">
+
+<input
+type="text"
+name="username"
+placeholder="@username"
+required
+maxlength="50">
 
 <label>වයස (Age) *</label>
-<input name="age" type="number" min="13" max="99" required>
 
-<label>කලින් හිටපු Squad එක (Previous Squad)</label>
-<input name="previous" placeholder="Squad Name / නැහැ">
+<input
+type="number"
+name="age"
+placeholder="ඔයාගේ වයස"
+min="13"
+max="99"
+required>
+
+<label>කලින් හිටපු Squad එක</label>
+
+<input
+type="text"
+name="previous"
+placeholder="Previous Squad / නැහැ">
 
 <label>දැනට වෙනත් Squad එකක ඉන්නවද? *</label>
+
 <select id="hasCurrent" required>
+
 <option value="">තෝරන්න</option>
+
 <option value="නැහැ">නැහැ</option>
+
 <option value="ඔව්">ඔව්</option>
+
 </select>
 
 <div id="currentWrap" class="hidden">
+
 <label>දැන් ඉන්න Squad එක</label>
-<input id="current" placeholder="Squad Name">
+
+<input
+type="text"
+id="current"
+placeholder="Squad Name">
+
 </div>
 
 <div class="notice">
-IMPORTANT: දැනට වෙනත් Squad එකක සාමාජිකයන් ලෙස සිටින අයගේ Applications භාරගන්නේ නැත!
+
+⚠️ IMPORTANT NOTICE
+
+දැනට වෙනත් Squad එකක සාමාජිකයන් ලෙස සිටින අයගේ Applications භාරගන්නේ නැත!
+
 </div>
 
-<button class="submit" type="submit">
-SUBMIT APPLICATION VIA WHATSAPP
+<button class="submit-btn" type="submit">
+SUBMIT APPLICATION VIA WHATSAPP 🩸
 </button>
+
 <p id="message"></p>
+
 </form>
 </div>
 </section>
-</main>
+
+<!-- FOOTER -->
 
 <footer>
-𝖃𝟕 - 𝐂 𝐑 𝐄 𝐖 🩸<br>
-THE GAME OF ALPHA
+
+<h3>𝖃𝟕 - 𝐂 𝐑 𝐄 𝐖 🩸</h3>
+
+<p>THE GAME OF ALPHA</p>
+
+<p>OFFICIAL WEBSITE © 2026</p>
+
 </footer>
 
+<!-- JAVASCRIPT -->
+
 <script>
-const form=document.getElementById("applicationForm");
-const select=document.getElementById("hasCurrent");
-const wrap=document.getElementById("currentWrap");
-const current=document.getElementById("current");
-const message=document.getElementById("message");
 
-select.addEventListener("change",()=>{
-const yes=select.value==="ඔව්";
-wrap.classList.toggle("hidden",!yes);
-current.required=yes;
+const form =
+document.getElementById("applicationForm");
+
+const select =
+document.getElementById("hasCurrent");
+
+const wrap =
+document.getElementById("currentWrap");
+
+const current =
+document.getElementById("current");
+
+const message =
+document.getElementById("message");
+
+select.addEventListener("change", function() {
+
+  const yes = this.value === "ඔව්";
+
+  wrap.classList.toggle("hidden", !yes);
+
+  current.required = yes;
+
 });
 
-form.addEventListener("submit",(e)=>{
-e.preventDefault();
+form.addEventListener("submit", function(e) {
 
-if(select.value==="ඔව්"){
-message.style.color="#ff5364";
-message.textContent="වෙනත් Squad එකක සිටින අයගේ Applications භාරගන්නේ නැත.";
-return;
-}
+  e.preventDefault();
 
-const data=new FormData(form);
+  if (select.value === "ඔව්") {
 
-const text=[
-"🩸 X7 CREW - NEW MEMBER APPLICATION",
-"━━━━━━━━━━━━━━━━━━",
-"👤 Name: "+data.get("name"),
-"🎵 TikTok Username: "+data.get("username"),
-"🎂 Age: "+data.get("age"),
-"⚜️ Previous Squad: "+(data.get("previous")||"නැහැ"),
-"🩸 Current Squad: නැහැ",
-"━━━━━━━━━━━━━━━━━━",
-"𝖃𝟕 - 𝐂 𝐑 𝐄 𝐖 🩸"
-].join("\n");
+    message.style.color = "red";
 
-const number="94754617010";
-const url="https://wa.me/"+number+"?text="+encodeURIComponent(text);
+    message.textContent =
+    "ඔබ දැනට වෙනත් Squad එකක සිටින නිසා Application එක භාරගත නොහැක.";
 
-window.open(url,"_blank");
-message.style.color="#aaa";
-message.textContent="WhatsApp විවෘත කර SEND ඔබන්න.";
+    return;
+
+  }
+
+  const data = new FormData(form);
+
+  const name = data.get("name");
+
+  const username = data.get("username");
+
+  const age = data.get("age");
+
+  const previous =
+  data.get("previous") || "නැහැ";
+
+  const text =
+
+`🩸 X7 CREW - NEW MEMBER APPLICATION
+
+━━━━━━━━━━━━━━━━━━
+
+👤 Name: ${name}
+
+🎵 TikTok Username: ${username}
+
+🎂 Age: ${age}
+
+⚜️ Previous Squad: ${previous}
+
+🩸 Current Squad: නැහැ
+
+━━━━━━━━━━━━━━━━━━
+
+𝖃𝟕 - 𝐂 𝐑 𝐄 𝐖 🩸`;
+
+  const phone = "94754617010";
+
+  const whatsappURL =
+  "https://wa.me/" + phone +
+  "?text=" + encodeURIComponent(text);
+
+  window.open(whatsappURL, "_blank");
+
+  message.style.color = "#aaa";
+
+  message.textContent =
+  "WhatsApp විවෘත කළ පසු SEND ඔබන්න. 🩸";
+
 });
+
 </script>
 
 </body>
